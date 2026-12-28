@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default admin role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>cisFxf59iVPkAkUJDJV1TfTS4qK3FCaAPo9IHezoclw=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2348566_safesync.admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 05:45:38</sys_created_on>
+        <sys_id>3ec350ffc31d57902474be3ed4013122</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2348566_safesync.admin</sys_name>
+        <sys_package display_value="Safesync" source="x_2348566_safesync">66c310ffc31d57902474be3ed40131f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Safesync">66c310ffc31d57902474be3ed40131f4</sys_scope>
+        <sys_update_name>sys_user_role_3ec350ffc31d57902474be3ed4013122</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 05:45:38</sys_updated_on>
+    </sys_user_role>
+</record_update>
